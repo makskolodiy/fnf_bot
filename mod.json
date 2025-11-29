@@ -1,0 +1,11 @@
+{
+  "name": "mod_file",
+  "description": "Automatic bot with perfect accuracy for all songs, including mods. BotPlay disabled.",
+  "version": "1.0.1",
+  "author": "MAKSIM Kolidiy",
+  "api_version": "0.6.3",
+  "folder": "mods",
+  "scripts": [],
+  "allowMods": true,
+  "type": "mod"
+}
